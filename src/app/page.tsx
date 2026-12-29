@@ -1,4 +1,4 @@
-import Root from '../pages/Root';
+import Root from '@/components/Root';
 export default function Home() {
   return (
     <>

@@ -1,6 +1,6 @@
 import { IconProp } from "@fortawesome/fontawesome-svg-core";
 import { APP_CONSTANTS } from "./appconstants";
-import { Layout } from "react-grid-layout";
+import type { Layout } from "react-grid-layout";
 
 interface Sidebar {
   label: string;
@@ -13,7 +13,7 @@ interface NamePath {
   callback?: any;
 }
 
-export const DASHBOARD_LAYOUT: Layout[] = [
+export const DASHBOARD_LAYOUT: Layout = [
   { i: "dashboard1", x: 0, y: 0, w: 2, h: 2 },
   { i: "dashboard2", x: 2, y: 0, w: 2, h: 2 },
   { i: "dashboard3", x: 4, y: 0, w: 2, h: 2 },
